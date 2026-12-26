@@ -26,7 +26,7 @@ proto.set = function(...args){
 	const item = args.pop();
 	const keys = args;
 	if(keys.length === 1){
-		return this._oldSet(...keys);
+		return this._oldSet(...keys, item);
 	}
 	else{
 		let map = this._oldGet(keys[0]);

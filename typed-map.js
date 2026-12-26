@@ -50,7 +50,7 @@ function TypedMap(Ctor, args){
 
 			
 			if(iterable){
-				if([...iterable].every(a=>(a instanceof Ctor))){
+				if([...iterable].every(a=>(a[1] instanceof Ctor))){
 					super(iterable);
 				}
 				else{
